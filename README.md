@@ -39,13 +39,7 @@ Built REST APIs with Node.js and Express, JWT authentication, CRUD operations, v
 ## 🏗️ Currently Building
 **StockPilot**, a multi-tenant B2B SaaS for inventory and warehouse management (full-stack, sandbox and production environments).
 
-## 📊 Activity
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CodeWithUsmanOfficial25&bg_color=0d1117&color=22d3ee&line=f472b6&point=ffffff&area=true&area_color=f472b6&hide_border=true&custom_title=Contribution%20Activity" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeWithUsmanOfficial25&theme=radical" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CodeWithUsmanOfficial25&theme=radical" />
-</div>
-
+## 🐍 Contribution Snake
 <img src="https://raw.githubusercontent.com/CodeWithUsmanOfficial25/CodeWithUsmanOfficial25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="snake" />
 
 <div align="center">
