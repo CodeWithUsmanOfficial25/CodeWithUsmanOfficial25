@@ -39,6 +39,9 @@ Built REST APIs with Node.js and Express, JWT authentication, CRUD operations, v
 ## 🏗️ Currently Building
 **StockPilot**, a multi-tenant B2B SaaS for inventory and warehouse management (full-stack, sandbox and production environments).
 
+## 📊 Activity
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats card" />
+
 ## 🐍 Contribution Snake
 <img src="https://raw.githubusercontent.com/CodeWithUsmanOfficial25/CodeWithUsmanOfficial25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="snake" />
 
